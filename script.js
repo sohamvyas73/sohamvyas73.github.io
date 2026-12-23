@@ -6,8 +6,9 @@ const phrases = [
   'Healthcare AI Developer',
   'Research & Patent Holder',
 ];
-let phraseIdx = 0, charIdx = 0, deleting = false;
 const el = document.getElementById('typed');
+// The first phrase is already in the HTML, so start fully typed
+let phraseIdx = 0, charIdx = phrases[0].length, deleting = true;
 
 function type() {
   const current = phrases[phraseIdx];
@@ -21,7 +22,7 @@ function type() {
     setTimeout(type, 80);
   }
 }
-type();
+if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) setTimeout(type, 1800);
 
 // Navbar scroll style
 const navbar = document.getElementById('navbar');
@@ -32,8 +33,18 @@ window.addEventListener('scroll', () => {
 });
 
 // Mobile hamburger
-document.getElementById('hamburger').addEventListener('click', () => {
-  document.querySelector('.nav-links').classList.toggle('open');
+const hamburger = document.getElementById('hamburger');
+const navLinks = document.getElementById('nav-links');
+
+function setMenu(open) {
+  navLinks.classList.toggle('open', open);
+  hamburger.setAttribute('aria-expanded', String(open));
+}
+
+hamburger.addEventListener('click', () => setMenu(!navLinks.classList.contains('open')));
+navLinks.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && navLinks.classList.contains('open')) { setMenu(false); hamburger.focus(); }
 });
 
 // Scroll fade-up animations

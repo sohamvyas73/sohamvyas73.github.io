@@ -2,7 +2,8 @@
 
 <p align="center">
   <b>AI Engineer · Researcher · Patent Holder</b><br/>
-  Building scalable AI systems across Healthcare, Fintech, Clean Energy & Metaverse
+  Building scalable AI systems across Healthcare, Fintech, Clean Energy & Metaverse<br/>
+  <a href="https://sohamvyas73.github.io/"><b>sohamvyas73.github.io</b></a>
 </p>
 
 <p align="center">
@@ -16,12 +17,12 @@
 
 ## About Me
 
-AI Engineer with **4+ years of experience** designing and deploying production-grade AI systems. I specialize in **Generative AI, LLMs, Computer Vision, Speech-to-Text, and DocumentAI** — with a track record spanning enterprise fintech platforms, healthcare intelligence, clean energy forecasting, and metaverse AI integrations.
+AI Engineer with **5+ years of experience** designing and deploying production-grade AI systems. I specialize in **Generative AI, LLMs, Computer Vision, Speech-to-Text, and DocumentAI** — with a track record spanning enterprise fintech platforms, healthcare intelligence, clean energy forecasting, and metaverse AI integrations.
 
 - 🏅 **M.Tech Gold Medalist** — CGPA 9.84, Pandit Deendayal Energy University
 - 🏦 Contributed to a fintech AI platform **nominated for Bank Tech Awards 2026** (Best AI Solution)
-- 📜 Holder of **2 patents** (1 granted, 1 published) from the Indian Patent Registry
-- 📚 **9+ peer-reviewed publications** at IEEE international conferences
+- 📜 **1 granted design patent and 1 published patent** at the Indian Patent Registry
+- 📚 **9+ research publications** across AI, Computer Vision, Clean Energy and Explainable AI
 
 ---
 
@@ -68,13 +69,13 @@ AI Engineer with **4+ years of experience** designing and deploying production-g
 
 ## Experience
 
-### AI Engineer — AiVantage Global
+### Senior AI Engineer — AiVantage Global
 **Sep 2025 – Present | Ahmedabad, IN**
 
 - Designed and deployed async **DocumentAI** systems processing **50,000+ documents/month** with soft tenant isolation, Azure Service Bus orchestration, and AKS-ready scalable microservices
-- Architected a **vLLM-powered Signature Intelligence engine** for contextual document understanding, signature validation, rule-based verification, and automated legacy banking workflow integration
+- Designed an **LLM-powered Signature Intelligence engine** for contextual document understanding, signature validation, rule-based verification, and automated legacy banking workflow integration
 - Built high-throughput **NER pipelines** for bulk entity extraction and attribute mapping across multi-source document ingestion systems
-- Reduced operational costs by **30%** through observability and cost-tracking mechanisms across AI processing stages
+- Developed observability and cost tracking across AI processing stages, contributing to a **30% reduction** in AI operating costs
 - Drove end-to-end AI system ownership: architecture → backend → orchestration → deployment, using LLMs, RAG, vLLM, LLMOps, and Azure AI Services
 - 🏆 Contributed to a fintech AI platform **nominated for Bank Tech Awards 2026 — "Best AI Solution"**
 
@@ -114,14 +115,22 @@ AI Engineer with **4+ years of experience** designing and deploying production-g
 
 ## Projects
 
+### [FlowMind AI](https://github.com/sohamvyas73/flowmind-ai) *(Open source, MIT)*
+- Drag-and-drop platform to **build, run, and automate AI-powered pipelines**, with 31 node types and 23 sample workflows
+- Covers AI agents, data pipelines, RAG, ML scoring and warehouse queries, with a full trace of every run
+
+### [ForgeSLM](https://github.com/sohamvyas73/forgeslm)
+- Conversational workbench to **design, train, distil, quantize, prune, and serve** small language models in plain English
+- Recommendation engine, 3D architecture view and per-stage metrics with regression checks
+
 ### AI in Clean Energy *(Nov 2021 – Sep 2024)*
 - Developed **forecasting, predictive maintenance, and battery aging models** using real-world power plant data from PDEU/GERMI — achieving up to **96% prediction accuracy**
 - Built impact analysis pipelines validated on live power plant environments, achieving **89% accuracy** in maintenance activity prediction
 
 ### Computer Vision for Surveillance System *(Feb 2023 – Sep 2024)*
 *Funded Project — Pandit Deendayal Energy University*
-- Patented automatic mapping system for **unmanned surveillance vehicles**
-- Developing pipeline for obstacle avoidance and real-time autonomous path remapping
+- Developed the technology behind a **published patent** for automatic mapping of unmanned surveillance vehicles
+- Built computer vision pipelines for obstacle avoidance and dynamic path remapping
 
 ---
 
@@ -141,8 +150,8 @@ AI Engineer with **4+ years of experience** designing and deploying production-g
 | Title | Venue | Year |
 |-------|-------|------|
 | The Impacts of Maintenance Weather and Aging on Solar Power Generation Forecasting and Prediction | IEEE IAS GlobConHT, Maldives | 2023 |
-| Prediction of Solar Power Generation and Maintenance Activities for 1MW Power Plant | IEEE IAS GlobConET, London | 2023 |
-| IoT Based Soyabean Pest Classification Using Transfer Learning and Explainable AI | IEEE CONECCT 2024, IISc Bengaluru | 2024 |
+| [Prediction of Solar Power Generation and Maintenance Activities for 1MW Power Plant](https://ieeexplore.ieee.org/document/10150076) | IEEE IAS GlobConET, London | 2023 |
+| [IoT Based Soyabean Pest Classification Using Transfer Learning and Explainable AI](https://ieeexplore.ieee.org/document/10677291) | IEEE CONECCT 2024, IISc Bengaluru | 2024 |
 
 ---
 
@@ -157,5 +166,5 @@ AI Engineer with **4+ years of experience** designing and deploying production-g
 
 <p align="center">
   <i>Open to collaborations in AI research, production LLM systems, and healthcare/fintech AI.</i><br/>
-  <a href="mailto:sohamvyas73@gmail.com">sohamvyas73@gmail.com</a> · <a href="https://www.linkedin.com/in/soham-vyas-062a3312a">LinkedIn</a> · <a href="https://scholar.google.com/citations?user=vtKjzUYAAAAJ&hl=en&oi=ao">Google Scholar</a>
+  <a href="mailto:sohamvyas73@gmail.com">sohamvyas73@gmail.com</a> · <a href="https://github.com/sohamvyas73">GitHub</a> · <a href="https://www.linkedin.com/in/soham-vyas-062a3312a">LinkedIn</a> · <a href="https://scholar.google.com/citations?user=vtKjzUYAAAAJ&hl=en&oi=ao">Google Scholar</a>
 </p>

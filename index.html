@@ -4,29 +4,48 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Soham Vyas — AI Engineer</title>
+  <meta name="description" content="AI Engineer with 5+ years building production AI systems across FinTech, Healthcare and Clean Energy: LLMs, RAG, DocumentAI, Computer Vision and Speech-to-Text." />
+  <meta name="theme-color" content="#0d1117" />
+  <link rel="canonical" href="https://sohamvyas73.github.io/" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sohamvyas73.github.io/" />
+  <meta property="og:title" content="Soham Vyas — AI Engineer" />
+  <meta property="og:description" content="AI Engineer with 5+ years building production AI systems across FinTech, Healthcare and Clean Energy: LLMs, RAG, DocumentAI, Computer Vision and Speech-to-Text." />
+  <meta property="og:image" content="https://sohamvyas73.github.io/images/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Soham Vyas, AI Engineer" />
+  <meta name="twitter:card" content="summary_large_image" />
+
   <link rel="stylesheet" href="style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
   <!-- NAV -->
-  <nav id="navbar">
+  <nav id="navbar" aria-label="Main">
     <div class="nav-inner">
       <span class="nav-logo">SV</span>
-      <ul class="nav-links">
+      <ul class="nav-links" id="nav-links">
         <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#experience">Experience</a></li>
         <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
         <li><a href="#patents">Patents</a></li>
         <li><a href="#publications">Publications</a></li>
         <li><a href="#education">Education</a></li>
         <li><a href="#contact" class="nav-cta">Contact</a></li>
       </ul>
-      <button class="hamburger" id="hamburger" aria-label="Menu">&#9776;</button>
+      <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">&#9776;</button>
     </div>
   </nav>
+
+  <main id="main">
 
   <!-- HERO -->
   <section id="hero">
@@ -34,25 +53,25 @@
       <p class="hero-greeting">Hello, I'm</p>
       <h1 class="hero-name">Soham Vyas</h1>
       <div class="hero-tagline">
-        <span class="typed-text" id="typed"></span><span class="cursor">|</span>
+        <span class="typed-text" id="typed">AI Engineer</span><span class="cursor" aria-hidden="true">|</span>
       </div>
       <p class="hero-sub">
         AI Engineer with 5+ years building production AI/ML systems across FinTech, Healthcare &amp; Clean Energy — Generative AI, LLMs, DocumentAI, RAG, Computer Vision &amp; Speech-to-Text.
-        Gold Medalist · 2 Patents · 9+ IEEE Publications.
+        M.Tech Gold Medalist · 1 granted and 1 published patent · 9+ research publications.
       </p>
       <div class="hero-actions">
-        <a href="#experience" class="btn btn-primary">View My Work</a>
+        <a href="#projects" class="btn btn-primary">View My Work</a>
         <a href="soham_vyas_resume.pdf" class="btn btn-outline" download="Soham_Vyas_Resume.pdf">Download Resume</a>
         <a href="#contact" class="btn btn-outline">Get In Touch</a>
       </div>
       <div class="hero-badges">
         <span class="badge">🏆 Gold Medalist — CGPA 9.84</span>
-        <span class="badge">📜 2 Patents Granted/Published</span>
-        <span class="badge">🏦 Bank Tech Awards 2026 Nominee</span>
-        <span class="badge">📚 9+ IEEE Publications</span>
+        <span class="badge">📜 1 Granted + 1 Published Patent</span>
+        <span class="badge">🏦 Platform nominated for Bank Tech Awards 2026</span>
+        <span class="badge">📚 9+ Research Publications</span>
       </div>
     </div>
-    <div class="hero-graphic">
+    <div class="hero-graphic" aria-hidden="true">
       <div class="orbit-ring ring1">
         <div class="orbit-dot" style="--delay:0s">🤖</div>
       </div>
@@ -89,121 +108,218 @@
         <div class="about-stats">
           <div class="stat-card"><span class="stat-num">5+</span><span class="stat-label">Years Experience</span></div>
           <div class="stat-card"><span class="stat-num">50K+</span><span class="stat-label">Docs/Month</span></div>
-          <div class="stat-card"><span class="stat-num">96%</span><span class="stat-label">Prediction Accuracy</span></div>
-          <div class="stat-card"><span class="stat-num">30%</span><span class="stat-label">Cost Reduction</span></div>
-          <div class="stat-card"><span class="stat-num">2</span><span class="stat-label">Patents</span></div>
+          <div class="stat-card"><span class="stat-num">96%</span><span class="stat-label">Peak Accuracy, Solar Forecasting</span></div>
+          <div class="stat-card"><span class="stat-num">30%</span><span class="stat-label">AI Operating Cost Reduction</span></div>
+          <div class="stat-card"><span class="stat-num">2</span><span class="stat-label">Patents (1 granted, 1 published)</span></div>
           <div class="stat-card"><span class="stat-num">9+</span><span class="stat-label">Publications</span></div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- SKILLS -->
-  <section id="skills">
+  <!-- PROJECTS -->
+  <section id="projects">
     <div class="container">
-      <h2 class="section-title">Tech <span class="accent">Stack</span></h2>
-      <div class="skills-grid">
+      <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
 
-        <div class="skill-group">
-          <h3>AI / ML Frameworks</h3>
-          <div class="tags">
-            <span class="tag">PyTorch</span>
-            <span class="tag">TensorFlow</span>
-            <span class="tag">Keras</span>
-            <span class="tag">HuggingFace</span>
-            <span class="tag">ONNX Runtime</span>
-            <span class="tag">OpenCV</span>
-            <span class="tag">Scikit-learn</span>
-            <span class="tag">Librosa</span>
-            <span class="tag">NLTK</span>
-            <span class="tag">Computer Vision</span>
-            <span class="tag">NLP</span>
-            <span class="tag">OCR</span>
-            <span class="tag">Speech-to-Text</span>
-            <span class="tag">NER</span>
+      <article class="project-card project-featured">
+        <div class="project-featured-header">
+          <div class="project-icon" aria-hidden="true">🧠</div>
+          <div>
+            <div class="project-os-badge">Open Source · MIT License</div>
+            <h3>FlowMind AI</h3>
+            <p class="project-date">Visual AI Workflow Builder</p>
+          </div>
+          <a href="https://github.com/sohamvyas73/flowmind-ai" target="_blank" rel="noopener" class="btn btn-outline btn-small" aria-label="View FlowMind AI on GitHub">View on GitHub →</a>
+        </div>
+        <a href="images/flowmind-loan-workflow.webp" target="_blank" rel="noopener" class="project-shot">
+          <img src="images/flowmind-loan-workflow.webp" width="1440" height="900" loading="lazy" alt="FlowMind AI canvas showing a loan eligibility workflow with validation, rules, AI risk analysis and approve or reject branches" />
+        </a>
+        <p class="project-featured-intro">An open-source platform to <strong>build, run, and automate AI-powered pipelines</strong> on a drag-and-drop canvas, with no code required. It covers AI agents, data pipelines, retrieval, ML scoring and warehouse queries, with a full trace of every run.</p>
+        <div class="project-featured-body">
+          <div>
+            <p class="project-featured-label">Key Features</p>
+            <ul class="project-featured-list">
+              <li><strong>31 node types</strong>: AI Agent, Decision, Rule Engine, RAG Answer, SQL, Quality Check, Drift Check &amp; more</li>
+              <li>Routing-aware execution engine with human-in-the-loop review</li>
+              <li>Live <code>/trigger</code> API endpoint for every saved workflow</li>
+              <li>Data quality gates, personal-data masking and run lineage</li>
+              <li><strong>23 sample workflows</strong>, including KYC, fraud detection and loan eligibility</li>
+            </ul>
+          </div>
+          <div>
+            <p class="project-featured-label">Tech Stack</p>
+            <div class="tag-rows">
+              <div class="tags">
+                <span class="tag tag-purple">LangChain</span>
+                <span class="tag tag-purple">Google Gemini</span>
+                <span class="tag tag-purple">RAG</span>
+              </div>
+              <div class="tags">
+                <span class="tag tag-green">FastAPI</span>
+                <span class="tag tag-green">PostgreSQL</span>
+                <span class="tag tag-green">Redis</span>
+                <span class="tag tag-green">DuckDB</span>
+                <span class="tag tag-green">Docker</span>
+              </div>
+              <div class="tags">
+                <span class="tag">React 18</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">React Flow</span>
+              </div>
+            </div>
           </div>
         </div>
+      </article>
 
-        <div class="skill-group">
-          <h3>Generative AI &amp; LLMs</h3>
-          <div class="tags">
-            <span class="tag tag-purple">LLMs</span>
-            <span class="tag tag-purple">RAG</span>
-            <span class="tag tag-purple">Prompt Engineering</span>
-            <span class="tag tag-purple">Fine-tuning</span>
-            <span class="tag tag-purple">LoRA / QLoRA</span>
-            <span class="tag tag-purple">LangChain</span>
-            <span class="tag tag-purple">LangGraph</span>
-            <span class="tag tag-purple">AI Agents</span>
-            <span class="tag tag-purple">Vector Databases</span>
-            <span class="tag tag-purple">LLMOps</span>
-            <span class="tag tag-purple">vLLM</span>
+      <article class="project-card project-featured">
+        <div class="project-featured-header">
+          <div class="project-icon" aria-hidden="true">⚒️</div>
+          <div>
+            <div class="project-os-badge">Public Repository</div>
+            <h3>ForgeSLM</h3>
+            <p class="project-date">Conversational Small Language Model Workbench</p>
+          </div>
+          <a href="https://github.com/sohamvyas73/forgeslm" target="_blank" rel="noopener" class="btn btn-outline btn-small" aria-label="View ForgeSLM on GitHub">View on GitHub →</a>
+        </div>
+        <a href="images/forgeslm-architecture.webp" target="_blank" rel="noopener" class="project-shot">
+          <img src="images/forgeslm-architecture.webp" width="1440" height="820" loading="lazy" alt="ForgeSLM architecture view with model presets, layer and attention controls, a 3D transformer stack and the agent chat panel" />
+        </a>
+        <p class="project-featured-intro">Describe the model you need in plain English, and an AI agent plans how to <strong>design, train, distil, quantize, prune, and serve</strong> it. An interactive 3D view shows the architecture layer by layer.</p>
+        <div class="project-featured-body">
+          <div>
+            <p class="project-featured-label">Key Features</p>
+            <ul class="project-featured-list">
+              <li>Chat-driven agent that plans multi-step recipes and calls tools</li>
+              <li>Recommendation engine that maps VRAM, latency and accuracy limits to an optimization recipe</li>
+              <li>Live parameter, memory and KV-cache estimates as you edit the architecture</li>
+              <li>Metrics after each stage, with regressions flagged back to the agent</li>
+            </ul>
+          </div>
+          <div>
+            <p class="project-featured-label">Tech Stack</p>
+            <div class="tag-rows">
+              <div class="tags">
+                <span class="tag tag-purple">PyTorch</span>
+                <span class="tag tag-purple">PEFT</span>
+                <span class="tag tag-purple">AutoAWQ</span>
+                <span class="tag tag-purple">vLLM</span>
+              </div>
+              <div class="tags">
+                <span class="tag tag-green">FastAPI</span>
+                <span class="tag tag-green">Celery</span>
+                <span class="tag tag-green">Redis</span>
+                <span class="tag tag-green">PostgreSQL</span>
+                <span class="tag tag-green">MLflow</span>
+              </div>
+              <div class="tags">
+                <span class="tag">React 18</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">Three.js</span>
+              </div>
+            </div>
           </div>
         </div>
+      </article>
 
-        <div class="skill-group">
-          <h3>ML Systems &amp; Deployment</h3>
-          <div class="tags">
-            <span class="tag tag-green">FastAPI</span>
-            <span class="tag tag-green">Flask</span>
-            <span class="tag tag-green">Docker</span>
-            <span class="tag tag-green">Kubernetes</span>
-            <span class="tag tag-green">CI/CD</span>
-            <span class="tag tag-green">MLflow</span>
-            <span class="tag tag-green">Triton Inference Server</span>
-            <span class="tag tag-green">REST APIs</span>
-            <span class="tag tag-green">Scalable ML Pipelines</span>
-            <span class="tag tag-green">Async Processing</span>
-          </div>
-        </div>
+      <div class="projects-divider"><span>Case Studies</span></div>
+      <div class="projects-grid">
 
-        <div class="skill-group">
-          <h3>Cloud &amp; Infrastructure</h3>
-          <div class="tags">
-            <span class="tag tag-blue">Azure AI</span>
-            <span class="tag tag-blue">Azure OpenAI</span>
-            <span class="tag tag-blue">GCP</span>
-            <span class="tag tag-blue">Apache Airflow</span>
-            <span class="tag tag-blue">Linux</span>
-            <span class="tag tag-blue">Git</span>
-            <span class="tag tag-blue">Python Automation</span>
+        <article class="project-card">
+          <div class="project-icon" aria-hidden="true">🏦</div>
+          <h3>DocumentAI Platform — Fintech</h3>
+          <p class="project-date">Sep 2025 – Present · AiVantage Global</p>
+          <dl class="case-study">
+            <dt>Problem</dt>
+            <dd>Banking workflows need large volumes of documents read, checked and validated, then fed into legacy systems.</dd>
+            <dt>What I built</dt>
+            <dd>Asynchronous DocumentAI services with Azure Service Bus orchestration, NER pipelines, an LLM-powered signature intelligence engine and tenant isolation. I owned delivery from architecture through deployment.</dd>
+            <dt>Result</dt>
+            <dd>50,000+ documents processed a month. Observability and cost tracking contributed to a 30% cut in AI operating costs.</dd>
+          </dl>
+          <div class="project-metrics">
+            <span>50,000+ docs/month</span>
+            <span>30% cost reduction</span>
           </div>
-        </div>
+          <div class="tags project-tags">
+            <span class="tag tag-small">LLMs</span>
+            <span class="tag tag-small">RAG</span>
+            <span class="tag tag-small">Azure Service Bus</span>
+            <span class="tag tag-small">AKS-ready</span>
+          </div>
+        </article>
 
-        <div class="skill-group">
-          <h3>AI Domains</h3>
-          <div class="tags">
-            <span class="tag tag-purple">DocumentAI</span>
-            <span class="tag tag-purple">FinTech AI</span>
-            <span class="tag tag-purple">Healthcare AI</span>
-            <span class="tag tag-purple">Computer Vision</span>
-            <span class="tag tag-purple">Medical AI</span>
-            <span class="tag tag-purple">Clean Energy</span>
+        <article class="project-card">
+          <div class="project-icon" aria-hidden="true">🏥</div>
+          <h3>Healthcare AI — Speech &amp; OCR</h3>
+          <p class="project-date">Oct 2024 – Aug 2025 · Artem HealthTech</p>
+          <dl class="case-study">
+            <dt>Problem</dt>
+            <dd>Lab reports and multilingual Indian speech have to become structured data before clinical systems can use them.</dd>
+            <dt>What I built</dt>
+            <dd>Speech-to-Text and OCR pipelines with automated LOINC code mapping, plus LLM-powered clinical decision support for questions over health records.</dd>
+            <dt>Result</dt>
+            <dd>90%+ accuracy while processing 30,000+ laboratory reports a month.</dd>
+          </dl>
+          <div class="project-metrics">
+            <span>90%+ accuracy</span>
+            <span>30,000+ reports/month</span>
           </div>
-        </div>
+          <div class="tags project-tags">
+            <span class="tag tag-small">Speech-to-Text</span>
+            <span class="tag tag-small">OCR</span>
+            <span class="tag tag-small">LLMs</span>
+            <span class="tag tag-small">LOINC</span>
+          </div>
+        </article>
 
-        <div class="skill-group">
-          <h3>Optimization &amp; Inference</h3>
-          <div class="tags">
-            <span class="tag tag-orange">ONNX</span>
-            <span class="tag tag-orange">Quantization</span>
-            <span class="tag tag-orange">Low-Latency Inference</span>
-            <span class="tag tag-orange">EdgeAI</span>
-            <span class="tag tag-orange">Real-Time Pipelines</span>
+        <article class="project-card">
+          <div class="project-icon" aria-hidden="true">⚡</div>
+          <h3>AI in Clean Energy</h3>
+          <p class="project-date">Nov 2021 – Sep 2024 · PDEU / GERMI</p>
+          <dl class="case-study">
+            <dt>Problem</dt>
+            <dd>Solar output depends on weather, maintenance and ageing, which makes generation and upkeep hard to plan.</dd>
+            <dt>What I built</dt>
+            <dd>Forecasting, predictive maintenance and battery ageing models trained on real-world power plant data.</dd>
+            <dt>Result</dt>
+            <dd>Up to 96% prediction accuracy, and 89% for maintenance activity, validated on live power plant environments.</dd>
+          </dl>
+          <div class="project-metrics">
+            <span>Up to 96% prediction accuracy</span>
+            <span>89% maintenance prediction</span>
           </div>
-        </div>
+          <div class="tags project-tags">
+            <span class="tag tag-small">Time Series</span>
+            <span class="tag tag-small">Forecasting</span>
+            <span class="tag tag-small">Predictive Maintenance</span>
+          </div>
+          <p class="project-link"><a href="https://ieeexplore.ieee.org/document/10150076" target="_blank" rel="noopener">Read the 1MW power plant paper →</a></p>
+        </article>
 
-        <div class="skill-group">
-          <h3>Model Architectures</h3>
-          <div class="tags">
-            <span class="tag tag-pink">CNNs</span>
-            <span class="tag tag-pink">RNNs</span>
-            <span class="tag tag-pink">LSTMs</span>
-            <span class="tag tag-pink">Transformers</span>
-            <span class="tag tag-pink">GANs</span>
-            <span class="tag tag-pink">Autoencoders</span>
+        <article class="project-card">
+          <div class="project-icon" aria-hidden="true">👁️</div>
+          <h3>Computer Vision Surveillance System</h3>
+          <p class="project-date">Feb 2023 – Sep 2024 · Funded by PDEU</p>
+          <dl class="case-study">
+            <dt>Problem</dt>
+            <dd>Unmanned surveillance vehicles need to map their surroundings and keep moving when the path is blocked.</dd>
+            <dt>What I built</dt>
+            <dd>Computer vision pipelines for automatic mapping, obstacle avoidance and dynamic path remapping.</dd>
+            <dt>Result</dt>
+            <dd>The underlying technology is covered by a published Indian patent application.</dd>
+          </dl>
+          <div class="project-metrics">
+            <span>📜 Patent Published</span>
+            <span>PDEU Funded</span>
           </div>
-        </div>
+          <div class="tags project-tags">
+            <span class="tag tag-small">Computer Vision</span>
+            <span class="tag tag-small">Path Planning</span>
+            <span class="tag tag-small">Autonomous Systems</span>
+          </div>
+          <p class="project-link"><a href="#patents">See the patent details →</a></p>
+        </article>
 
       </div>
     </div>
@@ -309,131 +425,53 @@
     </div>
   </section>
 
-  <!-- PROJECTS -->
-  <section id="projects">
+  <!-- SKILLS -->
+  <section id="skills">
     <div class="container">
-      <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
+      <h2 class="section-title">Tech <span class="accent">Stack</span></h2>
+      <div class="skills-grid">
 
-        <!-- OPEN SOURCE FEATURED -->
-        <div class="project-card project-featured">
-          <div class="project-featured-header">
-            <div class="project-icon" style="font-size:2.5rem;">🧠</div>
-            <div>
-              <div class="project-os-badge">Open Source · MIT License</div>
-              <h3 style="font-size:1.4rem;">FlowMind AI</h3>
-              <p class="project-date">Visual AI Workflow Builder</p>
-            </div>
-            <a href="https://github.com/sohamvyas73/flowmind-ai" target="_blank" class="btn btn-outline" style="margin-left:auto;white-space:nowrap;font-size:.85rem;padding:.5rem 1.1rem;">View on GitHub →</a>
-          </div>
-          <p style="color:var(--text-muted);margin-bottom:1.25rem;">
-            An open-source platform to <strong>build, run, and automate AI-powered pipelines</strong> using a drag-and-drop canvas — no code required.
-            Connect nodes visually to define multi-step AI workflows backed by Google Gemini, FastAPI, and PostgreSQL.
-            Includes <strong>14 built-in node types</strong>, live API triggers, full execution tracing, sandboxed Python execution,
-            and human-in-the-loop support.
-          </p>
-          <div class="project-featured-body">
-            <div>
-              <p class="project-featured-label">Key Features</p>
-              <ul class="project-featured-list">
-                <li>Drag-and-drop canvas with routing-aware execution engine</li>
-                <li>14 node types: AI Agent, Validator, Decision, Rule Engine, Code Runner, HTTP Request &amp; more</li>
-                <li>Live <code>/trigger</code> API endpoint per workflow + full execution tracing</li>
-                <li>Sandboxed Python execution · Human-in-the-loop mid-execution review</li>
-                <li>5 pre-built templates: KYC, Fraud Detection, Document Processing, Loan Eligibility</li>
-              </ul>
-            </div>
-            <div>
-              <p class="project-featured-label">Tech Stack</p>
-              <div class="tags" style="margin-bottom:.75rem;">
-                <span class="tag tag-purple">LangChain</span>
-                <span class="tag tag-purple">Google Gemini</span>
-                <span class="tag tag-purple">AI Agents</span>
-              </div>
-              <div class="tags" style="margin-bottom:.75rem;">
-                <span class="tag tag-green">FastAPI</span>
-                <span class="tag tag-green">Python 3.11</span>
-                <span class="tag tag-green">PostgreSQL</span>
-                <span class="tag tag-green">Redis</span>
-                <span class="tag tag-green">Docker</span>
-              </div>
-              <div class="tags">
-                <span class="tag">React 18</span>
-                <span class="tag">TypeScript</span>
-                <span class="tag">React Flow</span>
-                <span class="tag">Tailwind CSS</span>
-                <span class="tag">Vite</span>
-              </div>
-            </div>
+        <div class="skill-group">
+          <h3>Generative AI &amp; LLMs</h3>
+          <div class="tags">
+            <span class="tag tag-purple">LLMs</span>
+            <span class="tag tag-purple">RAG</span>
+            <span class="tag tag-purple">AI Agents</span>
+            <span class="tag tag-purple">LoRA / QLoRA Fine-tuning</span>
+            <span class="tag tag-purple">LangGraph</span>
+            <span class="tag tag-purple">vLLM</span>
           </div>
         </div>
 
-      <div class="projects-divider"><span>More Projects</span></div>
-      <div class="projects-grid">
-
-        <div class="project-card">
-          <div class="project-icon">⚡</div>
-          <h3>AI in Clean Energy</h3>
-          <p class="project-date">Nov 2021 – Sep 2024</p>
-          <p>Developed forecasting, predictive maintenance, and battery aging models using real-world power plant data from PDEU/GERMI.</p>
-          <div class="project-metrics">
-            <span>96% prediction accuracy</span>
-            <span>89% maintenance prediction</span>
-          </div>
-          <div class="tags" style="margin-top:1rem;">
-            <span class="tag tag-small">PyTorch</span>
-            <span class="tag tag-small">Time Series</span>
-            <span class="tag tag-small">MLflow</span>
-            <span class="tag tag-small">Predictive Maintenance</span>
+        <div class="skill-group">
+          <h3>Machine Learning</h3>
+          <div class="tags">
+            <span class="tag">PyTorch</span>
+            <span class="tag">HuggingFace</span>
+            <span class="tag">Computer Vision</span>
+            <span class="tag">DocumentAI / OCR</span>
+            <span class="tag">Speech-to-Text</span>
           </div>
         </div>
 
-        <div class="project-card">
-          <div class="project-icon">👁️</div>
-          <h3>Computer Vision Surveillance System</h3>
-          <p class="project-date">Feb 2023 – Sep 2024 · Funded by PDEU</p>
-          <p>Patented autonomous mapping system for unmanned surveillance vehicles with real-time obstacle avoidance and dynamic path remapping.</p>
-          <div class="project-metrics">
-            <span>📜 Patent Published</span>
-            <span>PDEU Funded</span>
-          </div>
-          <div class="tags" style="margin-top:1rem;">
-            <span class="tag tag-small">OpenCV</span>
-            <span class="tag tag-small">Path Planning</span>
-            <span class="tag tag-small">Autonomous Systems</span>
+        <div class="skill-group">
+          <h3>ML Systems &amp; Deployment</h3>
+          <div class="tags">
+            <span class="tag tag-green">FastAPI</span>
+            <span class="tag tag-green">Docker</span>
+            <span class="tag tag-green">Kubernetes</span>
+            <span class="tag tag-green">MLflow</span>
+            <span class="tag tag-green">Triton Inference Server</span>
           </div>
         </div>
 
-        <div class="project-card">
-          <div class="project-icon">🏦</div>
-          <h3>DocumentAI Platform — Fintech</h3>
-          <p class="project-date">Sep 2025 – Present</p>
-          <p>Enterprise-grade async DocumentAI system with LLM-powered signature intelligence, NER pipelines, and multi-tenant orchestration.</p>
-          <div class="project-metrics">
-            <span>50,000+ docs/month</span>
-            <span>30% cost reduction</span>
-          </div>
-          <div class="tags" style="margin-top:1rem;">
-            <span class="tag tag-small">vLLM</span>
-            <span class="tag tag-small">RAG</span>
-            <span class="tag tag-small">Azure Service Bus</span>
-            <span class="tag tag-small">AKS</span>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-icon">🏥</div>
-          <h3>Healthcare AI — Speech &amp; OCR</h3>
-          <p class="project-date">Oct 2024 – Aug 2025</p>
-          <p>Multilingual Indian Speech-to-Text and OCR pipelines for lab report processing with automated LOINC code mapping for healthcare intelligence.</p>
-          <div class="project-metrics">
-            <span>90%+ accuracy</span>
-            <span>30,000+ reports/month</span>
-          </div>
-          <div class="tags" style="margin-top:1rem;">
-            <span class="tag tag-small">Whisper</span>
-            <span class="tag tag-small">OCR</span>
-            <span class="tag tag-small">LLMs</span>
-            <span class="tag tag-small">Healthcare AI</span>
+        <div class="skill-group">
+          <h3>Cloud &amp; Infrastructure</h3>
+          <div class="tags">
+            <span class="tag tag-blue">Azure AI</span>
+            <span class="tag tag-blue">GCP</span>
+            <span class="tag tag-blue">Apache Airflow</span>
+            <span class="tag tag-blue">CI/CD</span>
           </div>
         </div>
 
@@ -444,7 +482,7 @@
   <!-- PATENTS -->
   <section id="patents">
     <div class="container">
-      <h2 class="section-title">Patents &amp; <span class="accent">Research</span></h2>
+      <h2 class="section-title"><span class="accent">Patents</span></h2>
       <div class="patents-grid">
 
         <div class="patent-card granted">
@@ -461,6 +499,7 @@
           <p class="patent-reg">Indian Patent Registry No: <strong>202321038021</strong></p>
           <p class="patent-year">2023</p>
           <p>Patent on a modular autonomous driving system enabling unmanned vehicles to navigate across multiple terrain types.</p>
+          <p class="project-link"><a href="https://iprsearch.ipindia.gov.in/PublicSearch/" target="_blank" rel="noopener">Look up the number on the Indian patent portal →</a></p>
         </div>
 
       </div>
@@ -470,14 +509,14 @@
   <!-- PUBLICATIONS -->
   <section id="publications">
     <div class="container">
-      <h2 class="section-title">IEEE <span class="accent">Publications</span></h2>
-      <p class="section-sub">9+ publications listed on <a href="https://scholar.google.com/citations?user=vtKjzUYAAAAJ&hl=en&oi=ao" target="_blank" class="accent-link">Google Scholar</a></p>
+      <h2 class="section-title">Research <span class="accent">Publications</span></h2>
+      <p class="section-sub">9+ publications listed on <a href="https://scholar.google.com/citations?user=vtKjzUYAAAAJ&amp;hl=en&amp;oi=ao" target="_blank" rel="noopener" class="accent-link">Google Scholar</a></p>
       <div class="pub-list">
 
         <div class="pub-card">
           <span class="pub-year">2024</span>
           <div class="pub-info">
-            <h4>IoT Based Soyabean Pest Classification Using Transfer Learning and Explainable AI</h4>
+            <h3><a href="https://ieeexplore.ieee.org/document/10677291" target="_blank" rel="noopener">IoT Based Soyabean Pest Classification Using Transfer Learning and Explainable AI</a></h3>
             <p>IEEE CONECCT 2024 · Indian Institute of Science (IISc), Bengaluru</p>
           </div>
         </div>
@@ -485,7 +524,7 @@
         <div class="pub-card">
           <span class="pub-year">2023</span>
           <div class="pub-info">
-            <h4>Prediction of Solar Power Generation and Maintenance Activities for 1MW Power Plant</h4>
+            <h3><a href="https://ieeexplore.ieee.org/document/10150076" target="_blank" rel="noopener">Prediction of Solar Power Generation and Maintenance Activities for 1MW Power Plant</a></h3>
             <p>IEEE IAS GlobConET 2023 · London, UK</p>
           </div>
         </div>
@@ -493,7 +532,7 @@
         <div class="pub-card">
           <span class="pub-year">2023</span>
           <div class="pub-info">
-            <h4>The Impacts of Maintenance Weather and Aging on Solar Power Generation Forecasting and Prediction</h4>
+            <h3>The Impacts of Maintenance Weather and Aging on Solar Power Generation Forecasting and Prediction</h3>
             <p>IEEE IAS GlobConHT 2023 · Maldives</p>
           </div>
         </div>
@@ -501,8 +540,8 @@
         <div class="pub-card pub-more">
           <span class="pub-year">+6</span>
           <div class="pub-info">
-            <h4>More Publications on Google Scholar</h4>
-            <p><a href="https://scholar.google.com/citations?user=vtKjzUYAAAAJ&hl=en&oi=ao" target="_blank" class="accent-link">View all 9+ publications →</a></p>
+            <h3>More Publications on Google Scholar</h3>
+            <p><a href="https://scholar.google.com/citations?user=vtKjzUYAAAAJ&amp;hl=en&amp;oi=ao" target="_blank" rel="noopener" class="accent-link">View all 9+ publications →</a></p>
           </div>
         </div>
 
@@ -513,7 +552,7 @@
   <!-- EDUCATION -->
   <section id="education">
     <div class="container">
-      <h2 class="section-title">Edu<span class="accent">cation</span></h2>
+      <h2 class="section-title"><span class="accent">Education</span></h2>
       <div class="edu-grid">
         <div class="edu-card">
           <div class="edu-icon">🎓</div>
@@ -547,17 +586,23 @@
           <span class="contact-icon">✉️</span>
           <span>sohamvyas73@gmail.com</span>
         </a>
-        <a href="https://www.linkedin.com/in/soham-vyas-062a3312a" target="_blank" class="contact-card">
+        <a href="https://github.com/sohamvyas73" target="_blank" rel="noopener" class="contact-card">
+          <span class="contact-icon" aria-hidden="true">💻</span>
+          <span>github.com/sohamvyas73</span>
+        </a>
+        <a href="https://www.linkedin.com/in/soham-vyas-062a3312a" target="_blank" rel="noopener" class="contact-card">
           <span class="contact-icon">💼</span>
           <span>linkedin.com/in/soham-vyas-062a3312a</span>
         </a>
-        <a href="https://scholar.google.com/citations?user=vtKjzUYAAAAJ&hl=en&oi=ao" target="_blank" class="contact-card">
-          <span class="contact-icon">📚</span>
+        <a href="https://scholar.google.com/citations?user=vtKjzUYAAAAJ&amp;hl=en&amp;oi=ao" target="_blank" rel="noopener" class="contact-card">
+          <span class="contact-icon" aria-hidden="true">📚</span>
           <span>Google Scholar</span>
         </a>
       </div>
     </div>
   </section>
+
+  </main>
 
   <!-- FOOTER -->
   <footer>
