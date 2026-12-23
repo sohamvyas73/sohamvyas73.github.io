@@ -149,7 +149,7 @@ AI Engineer with **5+ years of experience** designing and deploying production-g
 
 | Title | Venue | Year |
 |-------|-------|------|
-| The Impacts of Maintenance Weather and Aging on Solar Power Generation Forecasting and Prediction | IEEE IAS GlobConHT, Maldives | 2023 |
+| [The Impacts of Maintenance Weather and Aging on Solar Power Generation Forecasting and Prediction](https://ieeexplore.ieee.org/document/10087613) | IEEE IAS GlobConHT, Maldives | 2023 |
 | [Prediction of Solar Power Generation and Maintenance Activities for 1MW Power Plant](https://ieeexplore.ieee.org/document/10150076) | IEEE IAS GlobConET, London | 2023 |
 | [IoT Based Soyabean Pest Classification Using Transfer Learning and Explainable AI](https://ieeexplore.ieee.org/document/10677291) | IEEE CONECCT 2024, IISc Bengaluru | 2024 |
 

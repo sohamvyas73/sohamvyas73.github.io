@@ -138,26 +138,22 @@ section { padding: 6rem 0; }
 
 /* Hero graphic */
 .hero-graphic {
-  flex: 0 0 300px;
-  position: relative; height: 300px;
+  flex: 0 0 340px;
+  position: relative; height: 340px;
   display: flex; align-items: center; justify-content: center;
 }
-.center-icon {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 1.8rem; font-weight: 700;
-  background: linear-gradient(135deg, var(--accent), var(--accent2));
-  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-  background-clip: text;
-  z-index: 2;
+.hero-photo {
+  width: 200px; height: 200px; border-radius: 50%; object-fit: cover;
+  border: 3px solid var(--accent); z-index: 2;
 }
 .orbit-ring {
   position: absolute; border-radius: 50%;
   border: 1px dashed var(--border);
   display: flex; align-items: center; justify-content: center;
 }
-.ring1 { width: 120px; height: 120px; animation: spin 8s linear infinite; }
-.ring2 { width: 200px; height: 200px; animation: spin 14s linear infinite reverse; }
-.ring3 { width: 280px; height: 280px; animation: spin 20s linear infinite; }
+.ring1 { width: 252px; height: 252px; animation: spin 8s linear infinite; }
+.ring2 { width: 296px; height: 296px; animation: spin 14s linear infinite reverse; }
+.ring3 { width: 340px; height: 340px; animation: spin 20s linear infinite; }
 
 .orbit-dot {
   position: absolute;
@@ -418,7 +414,10 @@ footer {
   .hero-sub { margin: 0 auto 2rem; }
   .hero-actions { justify-content: center; }
   .hero-badges { justify-content: center; }
-  .hero-graphic { display: none; }
+  .hero-graphic { order: -1; flex: none; width: 170px; height: 170px; }
+  .hero-photo { width: 170px; height: 170px; }
+  .orbit-ring { display: none; }
+  .hero-content { flex: none; }
   .about-grid, .skills-grid, .projects-grid, .patents-grid, .edu-grid, .project-featured-body { grid-template-columns: 1fr; }
   .about-stats { grid-template-columns: repeat(3, 1fr); }
 }
